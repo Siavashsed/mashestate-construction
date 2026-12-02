@@ -599,5 +599,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Why a $6,400 Wall Move Taught Me to Fear Change Orders",
+    "slug": "control-change-orders-budget",
+    "meta_description": "Change orders blow up budgets because they're priced late and under pressure. Here's how a contractor and landlord keeps them under control.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/5915240/pexels-photo-5915240.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "construction-institute.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2023 Home Energy Credits Hit Contractors Harder Than Homeowners Expected",
+    "slug": "2023-energy-credits-contractors-reality",
+    "meta_description": "When the Inflation Reduction Act credits kicked in January 2023, heat pump jobs surged. Here's how it played out on real job sites and rentals.",
+    "date": "September 24, 2023",
+    "date_iso": "2023-09-24",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/6580232/pexels-photo-6580232.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "ahrinet.org"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
