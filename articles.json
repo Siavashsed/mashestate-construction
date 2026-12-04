@@ -652,5 +652,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Change Orders Blow Budgets Because of Vague Scopes, Not Villain Contractors",
+    "slug": "why-change-orders-blow-budgets",
+    "meta_description": "Change orders blow budgets when scope is vague and pricing happens too late. Here's how a working GC and landlord keeps them under control.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/6615028/pexels-photo-6615028.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "arxiv.org"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
