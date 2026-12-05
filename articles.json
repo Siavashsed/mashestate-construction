@@ -669,5 +669,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pay for Finished Work, Not Calendar Dates, or Lose Your Leverage",
+    "slug": "construction-payment-schedules-leverage",
+    "meta_description": "Construction payment schedules that keep you in control: milestone draws, honest retainage, lien waivers and the deposit math most owners get wrong.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/11021173/pexels-photo-11021173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cslb.ca.gov",
+      "consumer.ftc.gov",
+      "aia.org"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
