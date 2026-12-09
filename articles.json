@@ -723,5 +723,40 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Demo Day Goes Wrong in the First Hour, Not the Last",
+    "slug": "demolition-day-checklist-home-budget",
+    "meta_description": "A contractor's demolition day checklist: protect floors, test for lead and asbestos, mark utilities, and keep your budget and sanity intact.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/2846205/pexels-photo-2846205.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epa.gov",
+      "call811.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Inflation Reduction Act Just Rewrote the Rules for Home Retrofits",
+    "slug": "inflation-reduction-act-home-retrofits-2022",
+    "meta_description": "The Inflation Reduction Act, signed August 2022, changes retrofit math for contractors and landlords. Here's what it pays for and where it falls short.",
+    "date": "April 19, 2022",
+    "date_iso": "2022-04-19",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7546768/pexels-photo-7546768.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "federalreserve.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
