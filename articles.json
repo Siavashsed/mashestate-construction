@@ -758,5 +758,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Renovation Budget Is Wasted If the Water Keeps Coming In",
+    "slug": "fix-water-intrusion-before-renovating",
+    "meta_description": "Fix moisture, mold and water intrusion at the source before you renovate. A contractor's field-tested order of operations, with real numbers.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/11897601/pexels-photo-11897601.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "epa.gov",
+      "who.int",
+      "pubmed.ncbi.nlm.nih.gov"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
