@@ -776,5 +776,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Punch List Isn't a Chore, It's Your Last Leverage Over the Contractor",
+    "slug": "final-inspection-punch-list-closeout",
+    "meta_description": "Final inspections and punch lists decide whether a project really ends. Here's how to run both, hold retainage, and close out without lingering problems.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/39494027/pexels-photo-39494027.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fmicorp.com",
+      "construction-institute.org",
+      "iccsafe.org"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
