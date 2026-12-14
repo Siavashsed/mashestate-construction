@@ -794,5 +794,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Most Contractor Disputes Are Lost Before the First Shovel Hits Dirt",
+    "slug": "handle-contractor-disputes-protect-payments",
+    "meta_description": "Contractor disputes get won on paper, not in arguments. Learn how to protect your payments with draw schedules, change orders, lien waivers and a calm paper trail.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/8439703/pexels-photo-8439703.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "arcadis.com",
+      "nolo.com",
+      "adr.org"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
