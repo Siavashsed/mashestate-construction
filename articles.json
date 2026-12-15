@@ -829,5 +829,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Renovation Estimate Is Fiction. Here's How I Budget Anyway",
+    "slug": "renovation-cost-estimates-plan-anyway",
+    "meta_description": "Renovation cost estimates miss because of what's behind the walls, not bad math. Here's how a contractor and landlord budgets around that.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/6714343/pexels-photo-6714343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "psycnet.apa.org",
+      "sbs.ox.ac.uk"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
