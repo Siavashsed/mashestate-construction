@@ -846,5 +846,39 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Water Heater Swap Needs a Permit and Your Paint Job Doesn't",
+    "slug": "building-permits-what-needs-one-2",
+    "meta_description": "Structural, electrical, plumbing and gas work needs a permit. Paint and fences usually don't. Here's where the line sits and where it gets blurry.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7937361/pexels-photo-7937361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "census.gov",
+      "iccsafe.org"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "California's Rooftop Solar Mandate Is Coming, and Builders Are Scrambling",
+    "slug": "california-solar-mandate-new-homes-2019",
+    "meta_description": "California's 2020 solar requirement for new homes is nearly here. A contractor's view of the cost, the permit deadline, and what builders should do now.",
+    "date": "January 30, 2019",
+    "date_iso": "2019-01-30",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/19034531/pexels-photo-19034531.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "energy.ca.gov"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
