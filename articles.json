@@ -898,5 +898,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 2025 Renovation Budget Broke at the Supply Counter",
+    "slug": "material-costs-matter-more-than-labor",
+    "meta_description": "Why material costs matter more than labor in 2025: tariffs, short quote windows, and the buying moves that protect your renovation budget.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/4989514/pexels-photo-4989514.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whitehouse.gov",
+      "nahb.org",
+      "bls.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Lumber's Up 170% Since April, and Your Old Bid's Dead",
+    "slug": "2020-lumber-price-spike-fixed-bids",
+    "meta_description": "The 2020 lumber price spike is wrecking fixed bids. A contractor's September report on the causes, the costs and the contract fix.",
+    "date": "March 14, 2020",
+    "date_iso": "2020-03-14",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/39494029/pexels-photo-39494029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nahb.org",
+      "census.gov",
+      "trade.gov"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
