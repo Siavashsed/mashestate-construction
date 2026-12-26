@@ -935,5 +935,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "A $2,300 Floor Taught Me the Renovation Order That Works",
+    "slug": "renovation-order-water-first-finishes-last",
+    "meta_description": "The renovation order that avoids expensive rework: hazards, water, rough-ins, walls, then finishes. A contractor and landlord explains why.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/8491085/pexels-photo-8491085.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hud.gov",
+      "epa.gov",
+      "energystar.gov"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
