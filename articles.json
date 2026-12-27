@@ -953,5 +953,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Foundation Crack's Direction Matters More Than Its Size",
+    "slug": "foundation-cracks-serious-vs-cosmetic",
+    "meta_description": "Which foundation issues are serious and which are cosmetic? A contractor explains crack direction, movement, water and when to call an engineer.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/34313560/pexels-photo-34313560.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "concrete.org",
+      "pubs.usgs.gov",
+      "codes.iccsafe.org"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
