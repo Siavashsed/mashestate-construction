@@ -971,5 +971,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 8-Week Kitchen Remodel Is Really a 5-Month Job",
+    "slug": "realistic-renovation-timeline-2",
+    "meta_description": "A realistic renovation timeline: baths take 3 to 6 weeks on site, kitchens 6 to 12, whole houses 4 to 9 months, plus planning and lead times.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/10486225/pexels-photo-10486225.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "census.gov",
+      "epa.gov"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
