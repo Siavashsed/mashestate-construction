@@ -988,5 +988,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pick the Range Before You Swing a Hammer in That Kitchen",
+    "slug": "kitchen-decisions-before-demo-day",
+    "meta_description": "Kitchen renovation planning starts before demo day. Lock your layout, appliances, cabinets, power and venting first, or pay for it twice.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/37760311/pexels-photo-37760311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nkba.org",
+      "nfpa.org",
+      "codes.iccsafe.org",
+      "epa.gov",
+      "jlconline.com"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
