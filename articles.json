@@ -1008,5 +1008,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your $300 Change Order Is Really a $1,400 Decision",
+    "slug": "change-orders-control-scope-creep-budget",
+    "meta_description": "Change orders wreck budgets when scope is vague. How to control scope creep, price changes before work starts and protect your renovation money.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7841499/pexels-photo-7841499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "kpmg.com",
+      "cslb.ca.gov",
+      "consumer.ftc.gov",
+      "epa.gov",
+      "mckinsey.com"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
