@@ -1028,5 +1028,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pay 10% Down, Hold 15% Back: Contractor Money Rules",
+    "slug": "contractor-payment-schedule-how-much-upfront",
+    "meta_description": "A contractor payment schedule that protects you: how much to pay upfront, which milestones release money, and what to hold until the end.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7937688/pexels-photo-7937688.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cslb.ca.gov",
+      "labor.maryland.gov",
+      "ftc.gov",
+      "consumer.ftc.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "$8,000 Heat Pump Rebates Are Law. Don't Promise Them Yet.",
+    "slug": "inflation-reduction-act-contractors-2022",
+    "meta_description": "The 2022 Inflation Reduction Act put heat pump rebates and tax credits into law. A contractor-landlord on what to tell clients now.",
+    "date": "April 29, 2022",
+    "date_iso": "2022-04-29",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7535057/pexels-photo-7535057.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "congress.gov",
+      "irs.gov",
+      "bls.gov",
+      "freddiemac.com",
+      "energystar.gov"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
