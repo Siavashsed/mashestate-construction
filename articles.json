@@ -1068,5 +1068,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Pay for Finished Work: A Contractor's Payment Schedule That Holds Up",
+    "slug": "contractor-draws-holdback-payment-schedule",
+    "meta_description": "A contractor payment schedule should start near 10% down, follow finished work and hold 15% until the punch list is done. Here's how.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7681071/pexels-photo-7681071.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cslb.ca.gov",
+      "labor.maryland.gov",
+      "jchs.harvard.edu",
+      "consumer.ftc.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
