@@ -1087,5 +1087,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Living at Home During a Renovation Starts With One Sealed Room",
+    "slug": "living-at-home-during-renovation-plan",
+    "meta_description": "Living at home during a renovation? A contractor's room-by-room plan for dust, cooking, bathrooms, power and sleep without losing your mind.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Tom Mash",
+    "image": "https://images.pexels.com/photos/7415117/pexels-photo-7415117.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hud.gov",
+      "epa.gov",
+      "osha.gov",
+      "cdc.gov"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
